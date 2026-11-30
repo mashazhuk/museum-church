@@ -153,7 +153,8 @@ const emit = defineEmits<{
 .gallery-wall-wrapper {
   background: linear-gradient(180deg, #1d1916 0%, #2a241f 100%);
   min-height: calc(100vh - 70px);
-  padding: 2.5rem 2rem 4rem 2rem;
+  width: 100%;
+  padding: 2rem 1.5rem 3.5rem 1.5rem;
   color: #f4ebd9;
 }
 
@@ -193,8 +194,8 @@ const emit = defineEmits<{
 
 .stands-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
   align-items: stretch;
 }
 
@@ -202,6 +203,7 @@ const emit = defineEmits<{
   display: flex;
   flex-direction: column;
   cursor: pointer;
+  min-width: 0;
 }
 
 .poster-frame {

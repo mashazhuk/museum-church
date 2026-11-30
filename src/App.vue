@@ -158,6 +158,9 @@ function selectConcept(concept: ConceptType) {
 <style scoped>
 .app-container {
   min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
   display: flex;
   flex-direction: column;
   background: #151619;
@@ -174,13 +177,14 @@ function selectConcept(concept: ConceptType) {
 }
 
 .top-bar-inner {
-  max-width: 1300px;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 0.75rem 1.5rem;
+  padding: 0.65rem 1.25rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.5rem;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
 }
 
 /* Brand */
@@ -218,20 +222,22 @@ function selectConcept(concept: ConceptType) {
 /* Concept Switcher Tabs */
 .concept-switcher {
   display: flex;
+  flex-wrap: wrap;
   background: #1F2228;
   padding: 0.25rem;
   border-radius: 8px;
   border: 1px solid #333842;
   gap: 0.25rem;
+  max-width: 100%;
 }
 
 .concept-tab-btn {
   display: flex;
   align-items: center;
-  gap: 0.4rem;
-  padding: 0.45rem 0.85rem;
+  gap: 0.35rem;
+  padding: 0.4rem 0.7rem;
   border-radius: 6px;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 500;
   color: #9CA3AF;
   transition: all 0.2s ease;

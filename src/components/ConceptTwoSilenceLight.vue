@@ -183,7 +183,9 @@ function scrollToSection(id: string) {
 <style scoped>
 .concept-two-wrapper {
   background: #f1efe9;
-  padding-bottom: 3rem;
+  padding: 0 1rem 3rem 1rem;
+  width: 100%;
+  overflow-x: hidden;
   font-family: 'Inter', sans-serif;
   color: #2d3436;
 }
@@ -216,13 +218,14 @@ function scrollToSection(id: string) {
 }
 
 .light-canvas {
-  max-width: 1260px;
+  max-width: 1220px;
+  width: 100%;
   margin: 0 auto;
   background: #faf9f6;
   border: 1px solid #e6e2d8;
   border-radius: 20px;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.06);
-  padding: 0 3rem 2.5rem 3rem;
+  padding: 0 2.25rem 2.5rem 2.25rem;
   display: flex;
   flex-direction: column;
   gap: 3.5rem;

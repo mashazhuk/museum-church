@@ -284,8 +284,8 @@ function submitBooking() {
 /* Shrines Grid */
 .shrines-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
 }
 
 .shrine-card {
@@ -364,8 +364,8 @@ function submitBooking() {
 /* Saints Reader */
 .saints-reader-layout {
   display: grid;
-  grid-template-columns: 320px 1fr;
-  gap: 1.8rem;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 1.5rem;
   align-items: start;
 }
 

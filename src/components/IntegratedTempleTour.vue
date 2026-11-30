@@ -378,8 +378,8 @@ onUnmounted(() => {
 /* Main 2-column Interactive Grid */
 .tour-interactive-grid {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 1.8rem;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 1.5rem;
   align-items: start;
 }
 
@@ -389,6 +389,7 @@ onUnmounted(() => {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  min-width: 0;
 }
 
 .map-panel-top {
@@ -509,6 +510,7 @@ onUnmounted(() => {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
+  min-width: 0;
 }
 
 .tour-photo-frame {

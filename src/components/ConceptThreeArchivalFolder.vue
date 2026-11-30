@@ -167,7 +167,9 @@ function scrollToSection(id: string) {
 <style scoped>
 .concept-three-wrapper {
   background: #d8ccb8;
-  padding-bottom: 3rem;
+  padding: 0 1rem 3rem 1rem;
+  width: 100%;
+  overflow-x: hidden;
   font-family: 'PT Serif', serif;
   color: #2b211a;
 }
@@ -201,12 +203,13 @@ function scrollToSection(id: string) {
 }
 
 .folder-dossier {
-  max-width: 1260px;
+  max-width: 1220px;
+  width: 100%;
   margin: 0 auto;
   background: #ede4d3;
   border: 2px solid #bfa888;
   box-shadow: 8px 12px 0 rgba(43, 33, 26, 0.16);
-  padding: 0 3rem 2.5rem 3rem;
+  padding: 0 2.25rem 2.5rem 2.25rem;
   display: flex;
   flex-direction: column;
   gap: 3rem;

@@ -257,7 +257,9 @@ function scrollToSection(id: string) {
 <style scoped>
 .concept-one-wrapper {
   background: #ebe3d3;
-  padding-bottom: 3rem;
+  padding: 0 1rem 3rem 1rem;
+  width: 100%;
+  overflow-x: hidden;
   font-family: 'EB Garamond', Georgia, serif;
   color: #2c221e;
 }
@@ -292,12 +294,13 @@ function scrollToSection(id: string) {
 }
 
 .board-frame {
-  max-width: 1260px;
+  max-width: 1220px;
+  width: 100%;
   margin: 0 auto;
   background: #f7f2e7;
   border: 1px solid #cbb999;
   box-shadow: 0 20px 50px rgba(34, 24, 16, 0.14);
-  padding: 0 3rem 2.5rem 3rem;
+  padding: 0 2.25rem 2.5rem 2.25rem;
   display: flex;
   flex-direction: column;
   gap: 3rem;

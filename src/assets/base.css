@@ -53,6 +53,8 @@
 
 html, body {
   min-height: 100vh;
+  max-width: 100%;
+  overflow-x: hidden;
   background-color: #1A1C20;
   color: #2D3748;
   font-family: var(--font-sans);
