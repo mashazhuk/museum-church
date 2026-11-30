@@ -1,0 +1,53 @@
+@import './base.css';
+
+/* Full width app wrapper */
+#app {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Photo restoration filter utility classes */
+.filter-sepia {
+  filter: sepia(0.85) contrast(1.08) brightness(0.96);
+}
+
+.filter-bw {
+  filter: grayscale(1) contrast(1.18) brightness(0.98);
+}
+
+.filter-vintage {
+  filter: sepia(0.4) contrast(1.1) brightness(0.94);
+}
+
+.filter-natural {
+  filter: none;
+}
+
+/* Archival noise texture overlay */
+.paper-texture {
+  background-image: 
+    radial-gradient(#d3c6af 0.75px, transparent 0.75px),
+    radial-gradient(#d3c6af 0.75px, #f4efe6 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(182, 141, 64, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(182, 141, 64, 0.7);
+}

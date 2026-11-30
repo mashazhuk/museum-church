@@ -1,0 +1,73 @@
+/* Base Reset & Variables for Church Eparchial Museum */
+:root {
+  /* Common typography */
+  --font-serif-header: 'EB Garamond', 'Playfair Display', Georgia, serif;
+  --font-serif-body: 'PT Serif', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-typewriter: 'Courier Prime', 'Courier New', monospace;
+  --font-display: 'Cinzel', 'EB Garamond', Georgia, serif;
+
+  /* Concept 1: Chronicle & Stone */
+  --c1-bg: #F4EFE6;
+  --c1-bg-card: #ECE5D8;
+  --c1-text: #2B2620;
+  --c1-text-muted: #6B6154;
+  --c1-gold: #B68D40;
+  --c1-gold-dark: #8C6A28;
+  --c1-border: #D8CEBE;
+  --c1-passepartout: #F9F7F1;
+
+  /* Concept 2: Silence & Light */
+  --c2-bg: #F8F9FA;
+  --c2-card-bg: #FFFFFF;
+  --c2-text: #1C232B;
+  --c2-text-muted: #5A6672;
+  --c2-accent: #2C6E85;
+  --c2-accent-soft: rgba(44, 110, 133, 0.12);
+  --c2-gold: #C0A062;
+
+  /* Concept 3: Archival Folder */
+  --c3-kraft: #E4D5BE;
+  --c3-paper: #F3EBDD;
+  --c3-paper-aged: #E9DFCE;
+  --c3-ink: #231F20;
+  --c3-stamp-red: #A8282B;
+  --c3-pencil: #524B46;
+  --c3-border: #C8B9A1;
+
+  /* Universal UI */
+  --ui-nav-bg: #1B1E23;
+  --ui-nav-text: #E5E7EB;
+  --ui-gold: #D4AF37;
+  --shadow-subtle: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-medium: 0 10px 25px rgba(0, 0, 0, 0.08);
+  --shadow-deep: 0 20px 40px rgba(0, 0, 0, 0.16);
+  --shadow-archival: 2px 4px 14px rgba(60, 45, 30, 0.18);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100vh;
+  background-color: #1A1C20;
+  color: #2D3748;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
